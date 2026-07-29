@@ -1,0 +1,13 @@
+@keyframes zypento-quickview-spinner-icon {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+@mixin zypento-quickview-spinner($size: 48px, $border: #000, $borderTop: #fff, $borderSize: 6px) {
+    border: $borderSize solid $border; /* Light grey */
+    border-top: $borderSize solid $borderTop; /* Blue */
+    border-radius: 50%;
+    width: $size;
+    height: $size;
+    animation: zypento-quickview-spinner-icon 2s linear infinite;
+    display: inline-block;
+}

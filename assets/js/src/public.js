@@ -1,0 +1,1 @@
+import './public/quick-view-link-block';

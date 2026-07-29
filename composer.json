@@ -1,0 +1,31 @@
+{
+    "name": "sproutient/zypento-quick-view-for-woocommerce",
+    "description": "Integration for AgileCRM with CF7 and Ninja forms",
+    "type": "project",
+    "license": "gpl",
+    "authors": [
+        {
+            "name": "Zypento",
+            "email": "hello@zypento.com"
+        }
+    ],
+    "require-dev": {
+
+    },
+    "scripts": {
+        "post-install-cmd": [
+            "@generate-auto-load"
+        ],
+        "post-update-cmd": [
+            "@generate-auto-load"
+        ],
+        "generate-auto-load": [
+            "@composer dump-autoload"
+        ]
+
+
+    } ,
+    "autoload": {
+        "classmap": [""]
+    }          
+}

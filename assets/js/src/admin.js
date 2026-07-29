@@ -1,0 +1,1 @@
+import './admin/quick-view';
